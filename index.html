@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Download Samba v39.0 for Windows and play Samba against the computer.">
+<title>Samba for Windows</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f7f4e9;
+  --ink: #20342e;
+  --muted: #4a6057;
+  --green: #174e3e;
+  --line: #d8ddd1;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.65 "Segoe UI", system-ui, sans-serif;
+}
+main, footer { width: min(70rem, calc(100% - 3rem)); margin-inline: auto; }
+.hero { display: grid; grid-template-columns: 1fr 1.13fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; padding-block: clamp(3rem, 8vw, 6.5rem) 2.75rem; }
+h1, h2 { line-height: 1.12; margin: 0; }
+h1 { font: 600 clamp(3rem, 7vw, 5.8rem)/.95 Georgia, serif; letter-spacing: -.055em; }
+h2 { font: 600 clamp(1.6rem, 4vw, 2.15rem)/1.15 Georgia, serif; letter-spacing: -.025em; }
+.meta { color: var(--muted); font-size: .95rem; font-weight: 600; margin: 0 0 1rem; }
+.description { font-size: 1.08rem; max-width: 35ch; margin: 1.25rem 0 1.6rem; }
+a { color: var(--green); text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid #9b541c; outline-offset: 4px; }
+.download { display: inline-block; padding: .75rem 1.25rem; background: var(--green); color: #fff; border-radius: .4rem; font-weight: 700; text-decoration: none; }
+.download:hover { background: #103c30; }
+.links { display: flex; flex-wrap: wrap; gap: .25rem 1.15rem; font-size: .94rem; }
+figure { margin: 0; background: #183d31; border-radius: .65rem; padding: .55rem; box-shadow: 0 1rem 2rem #20382a21; }
+figure img { display: block; width: 100%; height: auto; border-radius: .25rem; }
+.play, .feedback { border-top: 1px solid var(--line); padding: 2.25rem 0; }
+.play ol { margin: .75rem 0 0; padding-left: 1.3rem; }
+.play p, .feedback p { color: var(--muted); margin: .75rem 0 0; }
+footer { border-top: 1px solid var(--line); padding-block: 1rem 2rem; color: var(--muted); font-size: .93rem; }
+@media (max-width: 48rem) {
+  main, footer { width: min(100% - 2rem, 36rem); }
+  .hero { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+</style>
+</head>
+<body>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div>
+      <p class="meta">v39.0 · Windows x86</p>
+      <h1 id="title">Samba</h1>
+      <p class="description">Play Samba against the computer. Choose your rules, save a hand to continue later, or open the illustrated guide from the Start window.</p>
+      <a class="download" href="https://github.com/BobInJupiter/samba/releases/download/v39.0/Samba-v39.0-Windows-x86.zip">Download for Windows</a>
+      <p class="links">
+        <a href="https://github.com/BobInJupiter/samba/releases/download/v39.0/Samba-v39.0-Source.zip">Source code</a>
+        <a href="https://github.com/BobInJupiter/samba/releases/download/v39.0/Samba-v39.0-Native-Sources.zip">Native library sources</a>
+        <a href="https://github.com/BobInJupiter/samba/releases/download/v39.0/Samba-v39.0-Release-SHA256.txt">SHA-256 checksums</a>
+        <a href="https://github.com/BobInJupiter/samba/releases/tag/v39.0">Release notes</a>
+      </p>
+      <a href="#feedback">Bugs, questions, and feedback</a>
+    </div>
+    <figure><img src="assets/samba-table.png" width="1024" height="768" alt="A Samba hand with the player’s cards across the top, melds below, and a frozen discard pile."></figure>
+  </section>
+  <section class="play" aria-labelledby="play-title">
+    <h2 id="play-title">Get started</h2>
+    <ol>
+      <li>Extract the entire Windows ZIP to a folder.</li>
+      <li>Run <strong>Setup.exe</strong> to install, or open <strong>samba.exe</strong> to play directly.</li>
+      <li>Choose <strong>Help</strong> from Samba’s Start window to learn the rules.</li>
+    </ol>
+    <p>Keep the extracted files together if you play directly from the folder.</p>
+  </section>
+  <section class="feedback" id="feedback" aria-labelledby="feedback-title">
+    <h2 id="feedback-title">Bugs, questions, and feedback</h2>
+    <p><a href="https://github.com/BobInJupiter/samba/issues/new">Report a bug on GitHub</a>. Include your Samba version, what you expected, and the steps to reproduce the problem.</p>
+    <p><a href="https://github.com/BobInJupiter/samba/discussions">Share feedback or ask a question on GitHub</a>. Ideas for improving Samba are welcome.</p>
+    <p>GitHub posts are public. Sign in to post.</p>
+  </section>
+</main>
+<footer>Based on <a href="https://sourceforge.net/projects/sambacanasta/">Fritz Dahlke’s original Samba</a>. Distributed under GNU GPL version 3. See About → Licenses for credits and third-party notices.</footer>
+</body>
+</html>
