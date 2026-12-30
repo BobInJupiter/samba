@@ -1,0 +1,30 @@
+object Form2: TForm2
+  Left = 564
+  Height = 221
+  Top = 307
+  Width = 373
+  Caption = 'About Samba'
+  ClientHeight = 221
+  ClientWidth = 373
+  Color = 2640680
+  LCLVersion = '0.9.30.4'
+  object Label1: TLabel
+    Left = 16
+    Height = 187
+    Top = 16
+    Width = 347
+    Caption = 'Samba'
+    Font.Color = clCream
+    ParentColor = False
+    ParentFont = False
+  end
+  object Button1: TButton
+    Left = 288
+    Height = 25
+    Top = 144
+    Width = 75
+    Caption = 'Close'
+    OnClick = Button1Click
+    TabOrder = 0
+  end
+end

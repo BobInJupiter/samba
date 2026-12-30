@@ -1,0 +1,39 @@
+Samba for Windows | v39.0
+
+Copyright (C) 2026 BobInJupiter for original human contributions only. Earlier rights remain with their owners.
+
+Open About > Licenses or Licenses/index.html for the terms, credits and source instructions.
+
+
+Extract the entire ZIP to its own folder. Choose either option.
+
+1. Run Setup.exe and choose who can use Samba. Setup uses Windows .NET Framework 4.x and adds Samba to Start and Installed apps. You can then remove the extracted folder.
+
+   Install for me only (default)
+   %LOCALAPPDATA%\Programs\Samba
+
+   Install for all users (administrator approval required)
+   Program Files (x86)\Samba on 64-bit Windows or Program Files\Samba on 32-bit Windows
+
+   Each Windows account has its own settings, saves, screenshots and statistics.
+
+2. Run samba.exe directly to play without installation. Keep the extracted folder while using this option.
+
+To upgrade or change installation scope, close Samba and uninstall the earlier copy first. If prompted, choose Yes to keep your data, then run the new Setup.exe.
+To uninstall, close all copies. In Windows Settings open Apps, then Installed apps (Windows 10, Apps & features). Find Samba and choose Uninstall. You can also run Uninstall.exe in the installed folder.
+
+All-users removal requires administrator approval and preserves all personal files automatically.
+For a current-user installation, Yes keeps data. No offers a separate permanent deletion confirmation. Cancel stops removal. Deleting data affects ALL copies under this account, including saved games and screenshots. Back up first. For direct play simply remove the extracted folder.
+
+Keep the folders and DLLs together. No Lazarus installation is needed for play.
+
+Choose Help on Start for the illustrated Player Guide. You can also open Documentation\Samba.html offline. Fritz Dahlke created the original Samba Canasta program in 2012.
+
+Samba uses your existing Windows profile under %LOCALAPPDATA%\Samba. Settings, saved games, statistics, screenshots and diagnostics are shared with other copies of Samba under the same Windows account. Back up that folder before changing versions. Removing the program folder leaves those files intact.
+
+Modified by BobInJupiter through December 30, 2026. GNU GPL version 3, without warranty. You may copy, modify and redistribute under the license in Licenses/GPL-3.0.txt. Read Licenses/README.md for third-party terms.
+Get Samba-v39.0-Source.zip beside this Windows ZIP from the same distributor at no additional charge.
+This software is based in part on the work of the Independent JPEG Group.
+Samba uses SDL 1.2.15 under LGPL 2.1. Keep all six DLLs with the program. See Licenses/README.md in the game folder for credits, terms and bundled SDL source.
+
+When sharing this release online, offer both ZIPs together with equivalent access. Include both ZIPs for offline copies. Preserve notices and provide matching source for any modifications.
