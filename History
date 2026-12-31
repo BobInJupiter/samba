@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BobInJupiter Samba History</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f7f4e9;
+      color: #20342e;
+      font: 1rem/1.65 "Segoe UI", system-ui, sans-serif;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    h1 {
+      font: 600 clamp(2rem, 6vw, 3rem)/1.15 Georgia, serif;
+    }
+
+
+    a {
+      color: #174e3e;
+      text-underline-offset: .18em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="./">Back to Samba downloads</a></p>
+
+    <h1 style="text-align: center;">BobInJupiter<br>Samba History</h1>
+	<figure>
+	  <img src="samba-history.png"
+	       alt="Samba game night"
+	       style="max-width: 100%; height: auto;">
+	</figure>
+
+
+<h2>Samba — From My Grandparents' Card Table to Your Computer</h2>
+
+<h3>A Family Tradition</h3>
+
+<p>My history with Samba goes back to my childhood in the 1950s.
+It was a favorite pastime at family gatherings, originally with
+grandparents on both sides of my family and later with my parents
+and siblings.</p>
+
+<p>My grandmother even made playing-card holders from the cardboard
+that came with folded shirts, held together with colored tape.
+With three decks of cards in play, those cardholders came in
+quite handy.</p>
+
+<p>An entry in my grandmother's travel journal dated
+October 9, 1962, reads:</p>
+
+<blockquote>
+    <p><em>“We have played Samba with the folks.
+    Bobby is a very good player.”</em></p>
+</blockquote>
+
+<p>I was 12 years old at the time.</p>
+
+<p>Throughout my adult life, I always looked forward to opportunities
+to play Samba when family members got together. As the years passed,
+however, those opportunities became increasingly rare.</p>
+
+<h3>Rediscovering Samba</h3>
+
+<p>In 2025, I searched the Internet for a computer version of Samba
+that would allow me to enjoy the game whenever I wanted.
+I was delighted to discover <strong>SambaCanasta</strong>,
+a free, open-source program developed by Fritz Dahlke of Germany.</p>
+
+<p>Although I enjoyed playing the game, the program had never
+progressed beyond its beta release and had not been updated since
+2013. It had several limitations and bugs, and my attempts to
+contact the original author were unsuccessful.</p>
+
+<p>Being a retired software programmer analyst, I was particularly
+interested in the availability of the original Pascal source code.</p>
+
+<h2>A New Chapter</h2>
+
+<p>On October 28, 2026, I embarked on a project in collaboration
+with ChatGPT from OpenAI to enhance and modernize Fritz's
+original program.</p>
+
+<p>What began as an effort to correct a few bugs evolved into a
+much more extensive development project. Over the following months,
+numerous improvements were made, including the visual presentation,
+ease of play, computer opponent strategy, configurable game rules,
+saved games, scoring, statistics and comprehensive English-language
+player documentation.</p>
+
+<p>The updated program, simply named <strong>Samba</strong>,
+also incorporates optional rules reflecting the game I grew
+up playing.</p>
+
+<h3>Sharing Samba with Others</h3>
+
+<p>During development, it occurred to me that there must be others
+who, like me, have fond memories of playing Samba with family and
+friends but no longer have the opportunity to do so.</p>
+
+<p>It is for those people, as well as anyone discovering this
+wonderful card game for the first time, that I am making Samba
+freely available.</p>
+
+<p>My sincere appreciation goes to Fritz Dahlke for creating the
+original program and making its source code available. Without
+his work, this project would not have been possible.</p>
+
+<p>I hope you enjoy playing Samba as much as I have for more
+than six decades.</p>
+
+<p>
+    <strong>BobInJupiter</strong><br>
+    December 2026
+</p>
+
+  </main>
+</body>
+</html>
